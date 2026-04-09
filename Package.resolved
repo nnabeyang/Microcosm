@@ -1,31 +1,20 @@
 {
-  "originHash" : "c57ce1115ea61b7c053f0eaa0cfaef251c21c2210abd177cf928ecc7447a176c",
+  "originHash" : "90ab65475225301d018e1b355a5a6302d3741730b78e6a16a6907205e924118a",
   "pins" : [
     {
       "identity" : "atprotoclient",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/germ-network/AtprotoClient.git",
+      "location" : "https://github.com/nnabeyang/AtprotoClient.git",
       "state" : {
-        "revision" : "c3dddbe228f8d13c19104b8f4c9c499c2da7e6cb",
-        "version" : "0.1.0"
+        "revision" : "a388bd26fbb922689f794318d70c7f890dba8bab"
       }
     },
     {
       "identity" : "atprototypes",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/germ-network/AtprotoTypes.git",
+      "location" : "https://github.com/nnabeyang/AtprotoTypes.git",
       "state" : {
-        "revision" : "de7f307ac346fbf2b92bf17f3eb31a260cc3a81b",
-        "version" : "0.1.1"
-      }
-    },
-    {
-      "identity" : "base32",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Jarema/Base32.git",
-      "state" : {
-        "revision" : "7f723a2e55f1c76e7c79263aebf89dbfcd58e77d",
-        "version" : "0.10.2"
+        "revision" : "dd7c8cb6597d343b91c52a24b991e6cb647a7945"
       }
     },
     {
@@ -44,6 +33,15 @@
       "state" : {
         "revision" : "9f542610331815e29cc3821d3b6f488db8715517",
         "version" : "1.6.0"
+      }
+    },
+    {
+      "identity" : "swift-bases",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-libp2p/swift-bases.git",
+      "state" : {
+        "revision" : "96615d4b582f9f6536d8278304ce2a64c8e5288a",
+        "version" : "0.2.0"
       }
     },
     {

@@ -15,16 +15,16 @@ let package = Package(
 	],
 	dependencies: [
 		.package(
-			url: "https://github.com/germ-network/AtprotoTypes.git",
-			from: "0.1.1"
+			url: "https://github.com/nnabeyang/AtprotoTypes.git",
+			revision: "dd7c8cb6597d343b91c52a24b991e6cb647a7945"
 		),
 		.package(
 			url: "https://github.com/germ-network/GermConvenience.git",
 			from: "0.1.0"
 		),
 		.package(
-			url: "https://github.com/germ-network/AtprotoClient.git",
-			from: "0.1.0"
+			url: "https://github.com/nnabeyang/AtprotoClient.git",
+			revision: "a388bd26fbb922689f794318d70c7f890dba8bab"
 		),
 		.package(url: "https://github.com/apple/swift-http-types.git", from: "1.5.1"),
 	],
