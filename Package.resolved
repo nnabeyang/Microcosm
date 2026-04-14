@@ -1,12 +1,12 @@
 {
-  "originHash" : "90ab65475225301d018e1b355a5a6302d3741730b78e6a16a6907205e924118a",
+  "originHash" : "7e75c5f70fc920ecd062850f187e01a9e95c3cb3eeb1873c54653d8555a883db",
   "pins" : [
     {
       "identity" : "atprotoclient",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/nnabeyang/AtprotoClient.git",
       "state" : {
-        "revision" : "a388bd26fbb922689f794318d70c7f890dba8bab"
+        "revision" : "b0507ac307053356d2814ee1bb8d51944a3ec889"
       }
     },
     {
@@ -14,16 +14,15 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/nnabeyang/AtprotoTypes.git",
       "state" : {
-        "revision" : "dd7c8cb6597d343b91c52a24b991e6cb647a7945"
+        "revision" : "7493c7d420d89f04e4cbdad0aee1719201891d46"
       }
     },
     {
       "identity" : "germconvenience",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/germ-network/GermConvenience.git",
+      "location" : "https://github.com/nnabeyang/GermConvenience.git",
       "state" : {
-        "revision" : "46b9a0778dbcdfb3a89b64bba007daf92e32b643",
-        "version" : "0.1.1"
+        "revision" : "2d26051414ad5e876745ec1caee14aaece55a41e"
       }
     },
     {
